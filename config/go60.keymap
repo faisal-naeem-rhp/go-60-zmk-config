@@ -161,12 +161,12 @@
 
         layer_Base {
             bindings = <
-&trans  &trans         &trans       &trans       &trans        &trans                                                             &kp CAPS  &trans        &trans       &trans       &trans            &trans
-&trans  &kp Q          &kp W        &kp E        &kp R         &kp T                                                              &kp Y     &kp U         &kp I        &kp O        &kp P             &trans
-&trans  &hmsl LSHFT A  &hml LGUI S  &hml LALT D  &hml LCTRL F  &kp G                                                              &kp H     &hmr RCTRL J  &hmr LALT K  &hmr RCMD L  &hmsr RSHFT SEMI  &trans
-&trans  &kp Z          &kp X        &kp C        &kp V         &kp B                                                              &kp N     &kp M         &kp COMMA    &kp DOT      &kp FSLH          &trans
-                       &trans       &trans       &trans                                                                                     &trans        &trans       &trans
-                                                                       &mo 3  &sk LSHFT  &to 0  &trans  &tmr 4 ESC  &tmr 2 SPACE
+&trans  &trans         &trans       &trans       &trans        &trans                                                          &kp CAPS  &trans        &trans       &trans       &trans            &trans
+&trans  &kp Q          &kp W        &kp E        &kp R         &kp T                                                           &kp Y     &kp U         &kp I        &kp O        &kp P             &trans
+&trans  &hmsl LSHFT A  &hml LGUI S  &hml LALT D  &hml LCTRL F  &kp G                                                           &kp H     &hmr RCTRL J  &hmr LALT K  &hmr RCMD L  &hmsr RSHFT SEMI  &trans
+&trans  &kp Z          &kp X        &kp C        &kp V         &kp B                                                           &kp N     &kp M         &kp COMMA    &kp DOT      &kp FSLH          &trans
+                       &trans       &trans       &trans                                                                                  &trans        &trans       &trans
+                                                                       &mo 3  &sk LSHFT  &to 0  &trans  &kp ESC  &tmr 2 SPACE
             >;
         };
 
@@ -189,17 +189,6 @@
 &trans  &trans     &kp K_MUTE  &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans                                                         &kp PG_DN  &kp LS(TAB)     &kp BACKSPACE  &kp TAB    &trans     &trans
                    &trans      &trans             &trans                                                                                     &trans          &trans         &trans
                                                                             &trans  &trans  &trans  &trans  &kp LS(RET)  &kp RET
-            >;
-        };
-
-        ctrl_mod {
-            bindings = <
-&trans  &trans     &trans     &trans     &trans     &trans                                                  &trans     &trans  &trans  &trans  &trans  &trans
-&trans  &trans     &trans     &trans     &kp LC(R)  &trans                                                  &kp LC(Y)  &trans  &trans  &trans  &trans  &trans
-&trans  &trans     &trans     &trans     &trans     &trans                                                  &trans     &trans  &trans  &trans  &trans  &trans
-&trans  &kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &trans                                                  &trans     &trans  &trans  &trans  &trans  &trans
-                   &trans     &trans     &trans                                                                        &trans  &trans  &trans
-                                                            &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
