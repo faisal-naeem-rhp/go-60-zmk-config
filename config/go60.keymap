@@ -173,7 +173,7 @@
         nav {
             bindings = <
 &trans  &trans     &trans      &trans             &trans           &trans                                                         &trans     &trans          &trans         &trans     &trans     &trans
-&trans  &trans     &trans      &trans             &trans           &trans                                                         &kp PG_UP  &kp LS(TAB)     &kp UP_ARROW   &kp TAB    &to 4      &trans
+&trans  &trans     &trans      &trans             &trans           &trans                                                         &kp PG_UP  &kp LS(TAB)     &kp UP_ARROW   &kp TAB    &trans     &trans
 &trans  &kp LSHFT  &kp LGUI    &kp LALT           &kp LCTRL        &kp INS                                                        &kp DEL    &kp LEFT_ARROW  &kp DOWN       &kp RIGHT  &kp LSHFT  &trans
 &trans  &trans     &kp K_MUTE  &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans                                                         &kp PG_DN  &kp HOME        &kp BACKSPACE  &kp END    &trans     &trans
                    &trans      &trans             &trans                                                                                     &trans          &trans         &trans
